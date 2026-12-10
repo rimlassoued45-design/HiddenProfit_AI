@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HiddenProfit AI</title>
+<meta name="claude:search" content="Page de présentation d’un projet d’application IA de gestion et de marketing pour femmes entrepreneuses à domicile. Elle décrit le problème, les fonctionnalités, l’approche multi-agents et RAG, et un scénario chiffré de vente de gâteaux. Style éditorial rose et prune avec un tableau comparant deux publicités.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF8FA;--ink:#2E1830;--soft:#6B4F68;--rose:#F6D3DC;--line:#E9C2CD;--gain:#1D7A63;--loss:#B3384A;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1C1220;--ink:#F7E9EE;--soft:#C9AFC4;--rose:#3A2340;--line:#4E3454;--gain:#5FC9A8;--loss:#F08597;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1C1220;--ink:#F7E9EE;--soft:#C9AFC4;--rose:#3A2340;--line:#4E3454;--gain:#5FC9A8;--loss:#F08597;color-scheme:dark}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:46rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1{font-size:clamp(2.6rem,9vw,4.6rem);line-height:1;font-weight:800;letter-spacing:-.03em;margin:0 0 1rem}
+.lead{font-size:1.25rem;color:var(--soft);max-width:34rem;margin:0}
+.hero{border-bottom:2px solid var(--ink);padding-bottom:2rem;margin-bottom:2.5rem}
+section{display:grid;grid-template-columns:2.5rem 1fr;gap:0 1rem;margin:2.25rem 0}
+.n{font-weight:800;font-size:1.6rem;color:var(--loss);line-height:1.2}
+h2{font-size:1.4rem;font-weight:600;margin:0 0 .5rem;line-height:1.25}
+p{margin:.4rem 0}
+ul{margin:.4rem 0;padding-left:1.1rem}
+li{margin:.3rem 0}
+b{font-weight:600}
+.ledger{background:var(--rose);border-radius:4px;padding:1.25rem;margin-top:1rem;overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:22rem;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:.35rem .5rem;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+tr.total td{border-bottom:none;font-weight:800;font-size:1.15rem}
+.gain{color:var(--gain)}.loss{color:var(--loss)}
+.note{font-size:.9rem;color:var(--soft)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--soft);font-size:.9rem}
+@media (max-width:30rem){section{grid-template-columns:1fr}.n{font-size:1.2rem}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<h1>HiddenProfit AI</h1>
+<p class="lead">Application intelligente de gestion et de marketing digital pour les femmes entrepreneuses à domicile. HiddenProfit signifie « bénéfice caché ».</p>
+</header>
+
+<section><div class="n">1</div><div>
+<h2>Du problème à l’idée</h2>
+<p><b>Problème :</b> les femmes qui travaillent à domicile ne savent pas toujours calculer leurs bénéfices réels. Elles peuvent oublier certaines dépenses, fixer un prix de vente inadapté ou investir dans des publicités qui ne rapportent pas d’argent.</p>
+<p><b>Cible :</b> les femmes qui vendent des gâteaux, des vêtements, des accessoires ou des produits faits maison sur Facebook, Instagram et WhatsApp.</p>
+<p><b>Solution :</b> une application qui calcule les dépenses, les bénéfices et les pertes, propose des prix de vente adaptés et analyse la rentabilité des publicités.</p>
+</div></section>
+
+<section><div class="n">2</div><div>
+<h2>Fonctionnalités et originalité</h2>
+<ul>
+<li><b>Calcul des bénéfices et des pertes :</b> enregistrer les dépenses (matières premières, emballage, électricité, livraison) et les ventes pour calculer le résultat réel.</li>
+<li><b>Suggestion du prix de vente :</b> analyser le coût de fabrication et proposer un prix adapté pour un bénéfice raisonnable.</li>
+<li><b>Analyse des publicités :</b> comparer les campagnes, identifier celles qui sont rentables ou déficitaires et proposer des améliorations.</li>
+</ul>
+<p><b>Originalité :</b> contrairement à une simple application de calcul, HiddenProfit AI analyse les données, détecte les pertes et donne des recommandations pour améliorer l’activité.</p>
+</div></section>
+
+<section><div class="n">3</div><div>
+<h2>Approche IA : Multi-agents + RAG</h2>
+<ul>
+<li><b>Agent financier :</b> calcule les dépenses, les bénéfices et les pertes.</li>
+<li><b>Agent marketing :</b> analyse les publicités.</li>
+<li><b>Agent conseiller :</b> propose des prix et des solutions pour améliorer les bénéfices.</li>
+</ul>
+<p>Le <b>RAG</b> retrouve les informations enregistrées par l’utilisatrice (prix, dépenses, ventes, résultats des publicités) pour fournir des réponses adaptées. Ce choix répartit les tâches entre plusieurs agents et base les conseils sur les données disponibles.</p>
+</div></section>
+
+<section><div class="n">4</div><div>
+<h2>Données, connaissances et outils</h2>
+<p>Les produits et les prix sont saisis par l’utilisatrice. Les dépenses et les ventes servent à calculer les coûts et les bénéfices. Les données des campagnes publicitaires mesurent leurs résultats.</p>
+<p><b>Modèle IA :</b> GPT ou Gemini. <b>Outils :</b> outil de calcul, système d’enregistrement des ventes et des dépenses, outil d’analyse des publicités et, éventuellement, génération de contenu publicitaire.</p>
+</div></section>
+
+<section><div class="n">5</div><div>
+<h2>Schéma de fonctionnement</h2>
+<p>Saisie des données par l’utilisatrice → l’Agent financier calcule coûts, bénéfices et pertes → l’Agent marketing analyse les publicités → l’Agent conseiller propose des prix et des recommandations → rapport clair. L’utilisatrice vérifie les résultats et garde la décision finale.</p>
+</div></section>
+
+<section><div class="n">6</div><div>
+<h2>Scénario : Sara et ses gâteaux</h2>
+<p>Un gâteau coûte 22 DT à fabriquer et 2 DT d’emballage, soit 24 DT. Vendu à 40 DT, le bénéfice avant publicité est de 16 DT. L’application peut proposer de tester 45 DT, soit 21 DT de bénéfice si les clients acceptent ce prix.</p>
+<div class="ledger">
+<table>
+<thead><tr><th>En DT</th><th>Publicité 1</th><th>Publicité 2</th></tr></thead>
+<tbody>
+<tr><td>Gâteaux vendus (40 DT)</td><td>5</td><td>1</td></tr>
+<tr><td>Chiffre d’affaires</td><td>200</td><td>40</td></tr>
+<tr><td>Fabrication</td><td>−110</td><td>−22</td></tr>
+<tr><td>Emballage</td><td>−10</td><td>−2</td></tr>
+<tr><td>Publicité</td><td>−30</td><td>−40</td></tr>
+<tr class="total"><td>Résultat</td><td class="gain">+50</td><td class="loss">−24</td></tr>
+</tbody>
+</table>
+</div>
+<p>L’application indique que la première publicité est rentable et que la deuxième doit être améliorée.</p>
+<p class="note">Chiffres fictifs, sans autres dépenses éventuelles.</p>
+</div></section>
+
+<section><div class="n">7</div><div>
+<h2>Contraintes et responsabilité</h2>
+<p><b>Contrainte technique ou économique :</b> les utilisations répétées de l’IA peuvent augmenter les coûts. <b>Mesure :</b> limiter les analyses inutiles et conserver les résultats déjà calculés.</p>
+<p><b>Enjeu éthique :</b> des informations incorrectes peuvent produire de mauvais résultats, et les données financières doivent rester confidentielles. <b>Mesure :</b> vérifier les informations saisies, signaler les données manquantes, protéger les données personnelles et laisser la décision finale à l’utilisatrice.</p>
+</div></section>
+
+<footer>Projet HiddenProfit AI</footer>
+</main>
+</body>
+</html>
